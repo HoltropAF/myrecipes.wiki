@@ -8,7 +8,7 @@ The first half explains where everything runs and where your recipes live. The s
 
 The app runs on your phone or in your browser. It's a web app that installs like a normal app; a service worker keeps its files on the device so it opens quickly and without a good connection. **Supabase** is the home of your account and your data: it signs you in by emailing a link, keeps your recipes, lists and plans in a Postgres database, and stores recipe photos. **Vercel** does nothing more than serve the built app and the setup wizard; myrecipes has no server functions of its own, so there are no secret keys to look after. The code lives on GitHub, where every push runs the checks and Vercel publishes the new version.
 
-A few outside services are only touched lightly. Fonts come from Google Fonts, the guest demo shows a couple of photos from Wikimedia Commons, and the photo button in the wizard opens a Google Images search in a new tab. The AI import never talks to an AI service at all: the app builds a prompt, you paste it into your own chatbot, and you bring the resulting file back.
+Everything else ships with the app itself: the fonts are in `public/fonts/` and the demo cookbook's photos in `public/demo/`, so opening the app or the guest demo contacts no one but Vercel and Supabase. The only outside sites are ones you choose to open: the photo button in the wizard starts a Google Images search in a new tab. The AI import never talks to an AI service at all: the app builds a prompt, you paste it into your own chatbot, and you bring the resulting file back.
 
 ## Where your data lives
 
@@ -16,7 +16,7 @@ Each recipe is one row in the `recipes` table, with its ingredients, steps and v
 
 `ingredient_tags` is the exception: a shared dictionary that says which ingredient words mean dairy, gluten, meat and so on, readable and editable by every signed-in user. A database trigger uses it to fill `recipe_computed_tags`, so allergen and diet labels are calculated once when a recipe changes, not on every page load. Photos go into the public `recipe-photos` bucket, in a folder per user that only that user can write to.
 
-The app keeps a copy of your last recipe list in the browser's storage, per account, so it can show your cookbook straight away and survive a flaky connection. A few small preferences, like how the shopping list is grouped, live there too. Guest mode never touches the database: its demo cookbook comes from `src/lib/demoData.js` and lives only in memory.
+The app keeps a copy of your last recipe list in the browser's storage, per account, so it can show your cookbook straight away and survive a flaky connection. A few small preferences, like how the shopping list is grouped, live there too. Guest mode never touches the database: its demo cookbook comes from `src/lib/demoData.js`, its photos from `public/demo/`, and everything lives only in memory, so the demo keeps working even when the database is asleep.
 
 ## Under the hood
 
