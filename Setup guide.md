@@ -2,6 +2,8 @@ You don't need this page to use myrecipes. Anyone can sign in to the [shared app
 
 This guide is for having your own copy, with your own database and your own web address. It costs nothing and involves no coding: you click through a few websites and copy two values from one to the other. If you'd like to be led through it one screen at a time, the app has a [setup wizard](https://myrecipes-pi.vercel.app/setup.html) covering the same ground, in English and Dutch.
 
+A copy of your own is also the way to full control. It doesn't depend on the shared app at all: if the shared database is asleep or the maintainer stops running it, your copy carries on, and your recipes are in a database only you manage. The one thing you take on is keeping your own free database awake, which is explained below and takes five minutes to set up once.
+
 The one thing to arrange first is a free **GitHub** account at [github.com/signup](https://github.com/signup). GitHub keeps your copy of the code, and Vercel needs it to put that copy online. For Supabase and Vercel you can then simply choose **Continue with GitHub**, so there are no extra passwords to remember.
 
 ## 1. Create your database

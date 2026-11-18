@@ -22,6 +22,8 @@ This wiki has three parts.
 
 **What if I lose my phone?** Your cookbook lives online, so you sign in on the new phone and everything is there.
 
+**What if the shared app is down?** The shared app runs on a free database that can fall asleep when nobody has used it for a week, and while it sleeps nobody can sign in. If you'd rather not depend on that, run your own copy with the [[Setup guide]]: it has its own database and web address, so it keeps working whatever happens to the shared one. A free database of your own can nap too, so keep it awake with the free ping described in the guide. Your recipes come along with a backup from Settings.
+
 **Can I get my recipes out?** Yes. Settings makes a complete backup file, or a printable PDF cookbook.
 
 **Are the allergen labels reliable?** Treat them as a hint. They are worked out automatically from ingredient names and can be wrong, so always check the ingredients yourself.
