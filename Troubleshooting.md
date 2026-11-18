@@ -8,6 +8,8 @@
 
 **The app shows an empty cookbook or "loading" for a long time.** Pull down to refresh. If you're on a weak connection the app shows the recipes from last time and catches up when it can. If nothing ever loads, the database may be asleep (see below, for your own copy).
 
+**A 💤 bar says the recipe database isn't answering.** The app can reach the internet but not the database behind it, usually because a free Supabase project has gone to sleep. Your recipes from last time stay visible; tap **Try again** in a minute. On the shared app that's for the maintainer to fix; on your own copy, see below.
+
 **I see "a new version is available".** Tap the banner; the app reloads with the update. If a screen ever goes blank right after an update, close the app fully and open it again.
 
 **A saved change disappeared.** Saving needs a connection. If you were offline, the app shows an error rather than pretending; make the change again once you're back online.
@@ -20,7 +22,7 @@
 
 **The app opens but sign-in links go to the wrong address.** In Supabase, open **Authentication → URL Configuration**, set **Site URL** to your own Vercel address and add the same address with `/**` under **Redirect URLs**. See step 3 of the [[Setup guide]].
 
-**The app says it can't reach the database, or shows nothing.** Free Supabase projects go to sleep after a week without visits. Sign in at supabase.com, open your project and click **Restore project**; after a minute, reload the app. The [[Setup guide]] explains how to keep it awake.
+**The app shows the 💤 "isn't answering" bar, or sign-in says it isn't answering.** Free Supabase projects go to sleep after a week without visits. Sign in at supabase.com, open your project and click **Restore project**; after a minute, reload the app. The [[Setup guide]] explains how to keep it awake.
 
 **Saving a recipe fails with a message about a missing column or table.** Your database is missing a newer part of the setup script. Run [supabase-schema.sql](https://github.com/HoltropAF/myrecipes/blob/main/supabase-schema.sql) again in Supabase's SQL Editor. It's safe to run on a database that's already in use: it only adds what's missing and never touches your recipes.
 
