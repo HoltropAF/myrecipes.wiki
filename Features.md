@@ -92,4 +92,4 @@ Settings has a search box, so you rarely need to hunt. **Appearance** covers lig
 
 ## Everywhere, also offline
 
-myrecipes installs on your home screen and keeps its own files on the device, so it opens even with a poor connection and shows the recipes it loaded last time. Saving changes needs a connection. When a new version is out, a small banner offers to update; tap it and the app reloads.
+myrecipes installs on your home screen and keeps its own files on the device, so it opens even with a poor connection and shows the recipes it loaded last time. Saving changes needs a connection. If the connection is fine but the database behind the app doesn't answer, a 💤 bar says so and offers **Try again**, while your recipes from last time stay on screen. When a new version is out, a small banner offers to update; tap it and the app reloads.
