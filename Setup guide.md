@@ -1,8 +1,18 @@
-You don't need this page to use myrecipes. Anyone can sign in to the [shared app](https://myrecipes-pi.vercel.app/) with an email address and start cooking.
+There are three ways to use myrecipes. They differ in who looks after what, so pick the one that fits how much you want to depend on someone else.
 
-This guide is for having your own copy, with your own database and your own web address. It costs nothing and involves no coding: you click through a few websites and copy two values from one to the other. If you'd like to be led through it one screen at a time, the app has a [setup wizard](https://myrecipes-pi.vercel.app/setup.html) covering the same ground, in English and Dutch.
+| | What you do | What depends on the maintainer |
+|---|---|---|
+| **1. The shared app** | Nothing: open [myrecipes-pi.vercel.app](https://myrecipes-pi.vercel.app/) and sign in with your email | Everything: the app, the database, keeping it awake, updates |
+| **2. Your own copy** | Follow this guide once (about 20 minutes, no coding) and keep your own free database awake | Nothing day to day. New features only reach you if you update your copy |
+| **3. Your own fork** | The same, but you start from a fork on GitHub, so you can pull in updates with one click and change the code | Nothing at all; you decide what changes and when |
 
-A copy of your own is also the way to full control. It doesn't depend on the shared app at all: if the shared database is asleep or the maintainer stops running it, your copy carries on, and your recipes are in a database only you manage. The one thing you take on is keeping your own free database awake, which is explained below and takes five minutes to set up once.
+**Level 1** is for most people. You don't need this page at all: everything is looked after for you. The one catch is that the shared app runs on a free database that can fall asleep when nobody has used it for a week, and then nobody can sign in until the maintainer wakes it.
+
+**Level 2** is what the rest of this guide sets up. Your copy has its own database and its own web address, so it carries on whatever happens to the shared app, and your recipes are in a database only you manage. In return you keep your own free database awake (a five-minute job, described below). It costs nothing and involves no coding: you click through a few websites and copy two values from one to the other. If you'd like to be led through it one screen at a time, the app has a [setup wizard](https://myrecipes-pi.vercel.app/setup.html) covering the same ground, in English and Dutch.
+
+**Level 3** is level 2 plus updates and changes. See [Your own fork](#your-own-fork) at the end of this page.
+
+Moving between levels is easy: make a **Full backup** in Settings in one place and use **Import a backup** in the other.
 
 The one thing to arrange first is a free **GitHub** account at [github.com/signup](https://github.com/signup). GitHub keeps your copy of the code, and Vercel needs it to put that copy online. For Supabase and Vercel you can then simply choose **Continue with GitHub**, so there are no extra passwords to remember.
 
@@ -47,3 +57,15 @@ insert into dictionary_editors (user_id) values ('your-user-uid-here');
 Your copy carries the original maker's links in the Settings footer. To change them, open your repository on GitHub, go to `src/components/views/SettingsView.jsx`, click the pencil icon, search for `settings-footer-links`, edit the links and click **Commit changes**. Vercel updates your app within a minute. The demo cookbook that guests see lives in `src/lib/demoData.js`, if you'd like to show your own recipes there.
 
 When you want to change more than that, the [[Developer guide]] is the place to go.
+
+## Your own fork
+
+A copy made with the Deploy button is yours to keep but stands on its own: improvements to myrecipes don't reach it. A **fork** stays linked to the original, so you can pull in updates whenever you like, and change the code if you want to.
+
+1. Do step 1 above to create your database, if you haven't already.
+2. Open [github.com/HoltropAF/myrecipes](https://github.com/HoltropAF/myrecipes) and click **Fork**, then **Create fork**.
+3. Go to [vercel.com/new](https://vercel.com/new), choose your fork under **Import Git Repository**, add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` under **Environment Variables**, and click **Deploy**.
+4. Do step 3 above to connect sign-in.
+
+To update later, open your fork on GitHub and click **Sync fork**. Vercel notices and publishes the new version within a minute. Sometimes an update also needs a database change; running `supabase-schema.sql` again in the SQL Editor brings your database up to date and never touches your recipes. The [[Developer guide]] explains how to change the code itself.
+
