@@ -34,7 +34,7 @@ To stop it happening, a small automatic visit every few days is enough. [cron-jo
 
 ## Locking the allergen dictionary
 
-The ingredient dictionary behind the allergen labels is shared by everyone on your copy. As long as nobody is listed as its editor, every signed-in person can change it. If other people use your copy, make yourself the only editor: in Supabase open **Authentication → Users**, copy your own **User UID**, then run this in the **SQL Editor** with your id filled in. Others can still add new words; only you can change or remove existing ones.
+The ingredient dictionary behind the allergen labels is shared by everyone on your copy. As long as nobody is listed as its editor, every signed-in person can change it. If other people use your copy, make yourself the only editor: in Supabase open **Authentication → Users**, copy your own **User UID**, then run this in the **SQL Editor** with your id filled in. Everyone else can then still add words or set their own tags, but only for their own recipes.
 
 ```sql
 insert into dictionary_editors (user_id) values ('your-user-uid-here');

@@ -42,6 +42,6 @@ Photos stay where they are online; the backup links to them rather than includin
 
 Only you. Every recipe, cook, list item and plan is stored with your account, and the database itself refuses to show it to anyone else, so even a mistake in the app can't leak it to another user. Recipe photos are the one exception to keep in mind: they're stored at a long, unguessable web address, which means anyone you give that exact address to can open the picture.
 
-One list is shared on purpose: the ingredient dictionary that decides which ingredients count as dairy, gluten, meat and so on. It belongs to everyone, so an improvement one person makes helps all. Anyone can add a missing word in Settings, but only the dictionary's editors can change or remove an existing one, so nobody can accidentally rewrite the labels for everybody else.
+One list is shared on purpose: the ingredient dictionary that decides which ingredients count as dairy, gluten, meat and so on. Its editors keep it, so one person's slip can't change everybody's labels. You can still add a word it's missing, or give a word different tags, in Settings or while adding a recipe. Those changes are saved for your own recipes only, and since nobody checks them, those labels are your own responsibility.
 
 The person running the app (for the shared app, that's the maintainer) can technically see the database, as with any online service. If you'd rather nobody could, the [[Setup guide]] shows how to run your own copy.
