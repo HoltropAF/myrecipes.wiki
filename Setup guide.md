@@ -32,6 +32,14 @@ A free Supabase project goes to sleep after seven days without visits. Nothing i
 
 To stop it happening, a small automatic visit every few days is enough. [cron-job.org](https://cron-job.org) does this for free: create a cronjob with your Supabase Project URL and set it to run every five days.
 
+## Locking the allergen dictionary
+
+The ingredient dictionary behind the allergen labels is shared by everyone on your copy. As long as nobody is listed as its editor, every signed-in person can change it. If other people use your copy, make yourself the only editor: in Supabase open **Authentication → Users**, copy your own **User UID**, then run this in the **SQL Editor** with your id filled in. Others can still add new words; only you can change or remove existing ones.
+
+```sql
+insert into dictionary_editors (user_id) values ('your-user-uid-here');
+```
+
 ## Making it yours
 
 Your copy carries the original maker's links in the Settings footer. To change them, open your repository on GitHub, go to `src/components/views/SettingsView.jsx`, click the pencil icon, search for `settings-footer-links`, edit the links and click **Commit changes**. Vercel updates your app within a minute. The demo cookbook that guests see lives in `src/lib/demoData.js`, if you'd like to show your own recipes there.

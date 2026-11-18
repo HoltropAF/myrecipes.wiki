@@ -1,14 +1,20 @@
 ## Home: deciding what to cook
 
-<img src="images/home.png" align="right" hspace="14" width="260" alt="The recipe index on Home: 1 Can't decide?, 2 Kitchen stats">
+<img src="images/home.png" align="right" hspace="14" width="260" alt="The recipe index on Home: 1 Can't decide?, 2 What can I make?, 3 Kitchen stats">
 
-Home is the page for when you're hungry rather than browsing. **Can't decide?** **(1)** asks what kind of thing you're after and then picks one recipe for you, based on the time of day and what you haven't cooked in a while. Don't like it? Ask for another one. **Kitchen stats** **(2)** opens your stats. Signed in, Home also has shortcuts to add a recipe, import one, log a cook, and jot down a bug or idea for later.
+Home is the page for when you're hungry rather than browsing. **Can't decide?** **(1)** asks what kind of thing you're after and then picks one recipe for you, based on the time of day and what you haven't cooked in a while. Don't like it? Ask for another one. **What can I make?** **(2)** works the other way round, from what's in your fridge. **Kitchen stats** **(3)** opens your stats. Signed in, Home also has shortcuts to add a recipe, import one, log a cook, and jot down a bug or idea for later.
 
 <br clear="all">
 
 <img src="images/decide.png" align="left" hspace="14" width="380" alt="Can't decide: a. choose dinner, breakfast or a drink; b. the suggestion with Another one and Yes, this one">
 
 The suggestion takes a short moment on purpose; an instant answer feels random. Tap **Yes, this one** and the recipe opens, ready to cook.
+
+<br clear="all">
+
+<img src="images/fridge.png" align="right" hspace="14" width="250" alt="What can I make: the ingredients you typed as chips, Shakshuka missing one thing (cayenne pepper) and a sandwich missing two">
+
+**What can I make?** asks what you have. Type it with commas, like "eieren, ui, paprika, gehakt", and the app sorts your recipes into what you can make right now, what's missing one thing and what's missing two, and tells you exactly what you'd still need. Salt, oil, sugar and the like are assumed. A word also covers longer ones, so "kip" counts for "kipfilet". Tap a recipe to open it.
 
 <br clear="all">
 
@@ -82,7 +88,7 @@ Kitchen stats counts what's in your cookbook and what actually ends up on the ta
 
 ## Settings
 
-Settings has a search box, so you rarely need to hunt. **Appearance** covers light, dark or automatic theme, the colour palette and the icon on the Home button. **Recipes** covers metric or US units, the default view, whether search looks at titles or ingredients, and which category the cookbook opens on. **Tags** lets you tidy up your tags and the shared allergen dictionary. **Backup & export** makes a full backup, a PDF cookbook, or reads a backup back in; see [[Using the app]]. At the bottom you'll find how much space the app takes on your device, which version you're running, and a button to check for updates.
+Settings has a search box, so you rarely need to hunt. **Appearance** covers light, dark or automatic theme, the colour palette and the icon on the Home button. **Recipes** covers metric or US units, the default view, whether search looks at titles or ingredients, and which category the cookbook opens on. **Tags** lets you tidy up your tags and the shared allergen dictionary. Anyone can add a new word to the dictionary; changing or removing an existing word is reserved for its editors, so one slip can't change everyone's labels. **Backup & export** makes a full backup, a PDF cookbook, or reads a backup back in; see [[Using the app]]. At the bottom you'll find how much space the app takes on your device, which version you're running, and a button to check for updates.
 
 ## Everywhere, also offline
 
