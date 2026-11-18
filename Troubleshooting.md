@@ -1,0 +1,29 @@
+## Using the app
+
+**The sign-in email doesn't arrive.** Give it a minute and check your spam or promotions folder; it comes from Supabase, not from myrecipes. Supabase only sends a few of these emails per hour, so if you tapped the button several times, wait a while before trying again.
+
+**The link opens, but I'm not signed in.** Open the link on the same device and browser where you asked for it. On iPhone, a link from the Mail app opens in Safari, so ask for the link from Safari too, or from the home-screen app.
+
+**I can't add or edit recipes.** You're probably in guest mode; a bar at the top says "Exploring as guest". Guest mode is read-only. Go to Settings, tap **Exit guest mode** and sign in with your email.
+
+**The app shows an empty cookbook or "loading" for a long time.** Pull down to refresh. If you're on a weak connection the app shows the recipes from last time and catches up when it can. If nothing ever loads, the database may be asleep (see below, for your own copy).
+
+**I see "a new version is available".** Tap the banner; the app reloads with the update. If a screen ever goes blank right after an update, close the app fully and open it again.
+
+**A saved change disappeared.** Saving needs a connection. If you were offline, the app shows an error rather than pretending; make the change again once you're back online.
+
+**The allergen labels are wrong.** They come from the shared ingredient dictionary. Fix the entry under Settings → Tags → allergen tags, and every recipe with that ingredient updates.
+
+**Something else is broken.** [Open an issue](https://github.com/HoltropAF/myrecipes/issues) and say what you tapped and what you expected. A screenshot helps a lot.
+
+## Running your own copy
+
+**The app opens but sign-in links go to the wrong address.** In Supabase, open **Authentication → URL Configuration**, set **Site URL** to your own Vercel address and add the same address with `/**` under **Redirect URLs**. See step 3 of the [[Setup guide]].
+
+**The app says it can't reach the database, or shows nothing.** Free Supabase projects go to sleep after a week without visits. Sign in at supabase.com, open your project and click **Restore project**; after a minute, reload the app. The [[Setup guide]] explains how to keep it awake.
+
+**Saving a recipe fails with a message about a missing column or table.** Part of the database script hasn't been run. Run `supabase-schema.sql` and then each file in the `supabase/migrations` folder, oldest first, in Supabase's SQL Editor. See the [[Setup guide]].
+
+**Photos don't upload.** The `recipe-photos` storage bucket is missing. Create it in Supabase under **Storage → New bucket**, name it exactly `recipe-photos` and make it public.
+
+**My Vercel deploy failed.** Open the failed deployment in Vercel and read the last red lines of the build log. The usual cause is a missing `VITE_SUPABASE_URL` or `VITE_SUPABASE_ANON_KEY`; add them under **Settings → Environment Variables** and redeploy. The [[Developer guide]] covers reading errors in more depth.

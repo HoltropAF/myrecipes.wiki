@@ -1,0 +1,77 @@
+This page is for people who want to know how myrecipes works under the surface, or who want to change the code, whether that's tweaking your own copy or helping improve the app. If you only want the app running, the [[Setup guide]] is all you need.
+
+The first half explains where everything runs and where your recipes live. The second half shows how to work on the code on your own computer.
+
+## How myrecipes is built
+
+![System map: the myrecipes app on your device, Supabase, Vercel, GitHub and the outside services it uses](images/system-map.png)
+
+The app runs on your phone or in your browser. It's a web app that installs like a normal app; a service worker keeps its files on the device so it opens quickly and without a good connection. **Supabase** is the home of your account and your data: it signs you in by emailing a link, keeps your recipes, lists and plans in a Postgres database, and stores recipe photos. **Vercel** does nothing more than serve the built app and the setup wizard; myrecipes has no server functions of its own, so there are no secret keys to look after. The code lives on GitHub, where every push runs the checks and Vercel publishes the new version.
+
+A few outside services are only touched lightly. Fonts come from Google Fonts, the guest demo shows a couple of photos from Wikimedia Commons, and the photo button in the wizard opens a Google Images search in a new tab. The AI import never talks to an AI service at all: the app builds a prompt, you paste it into your own chatbot, and you bring the resulting file back.
+
+## Where your data lives
+
+Each recipe is one row in the `recipes` table, with its ingredients, steps and variants kept inside it as JSON. Around it sit a handful of smaller tables: `cook_log` for every time you cooked something, `shopping_list`, `meal_groups` for the week planner (including the "Recipes to plan" inbox), `collections` and `collection_recipes`, `recipe_groups` for linked versions of a dish, `user_preferences`, and `app_feedback` for the Home tab's bug-and-idea notes. Every one of these has row-level security that only lets the signed-in person read and write their own rows.
+
+`ingredient_tags` is the exception: a shared dictionary that says which ingredient words mean dairy, gluten, meat and so on, readable and editable by every signed-in user. A database trigger uses it to fill `recipe_computed_tags`, so allergen and diet labels are calculated once when a recipe changes, not on every page load. Photos go into the public `recipe-photos` bucket, in a folder per user that only that user can write to.
+
+The app keeps a copy of your last recipe list in the browser's storage, per account, so it can show your cookbook straight away and survive a flaky connection. A few small preferences, like how the shopping list is grouped, live there too. Guest mode never touches the database: its demo cookbook comes from `src/lib/demoData.js` and lives only in memory.
+
+## Under the hood
+
+`src/App.jsx` is the shell. It decides between the sign-in screen, guest mode and your cookbook, loads your recipes and preferences, and switches between the tabs. Each tab is a file in `src/components/views/`, loaded only when you first open it: `AllRecipesView`, `ShoppingListView`, `HomeView`, `MealPrepView`, `StatsView` and `SettingsView`. A single recipe is `RecipeDetail.jsx`, with its tabs in `components/recipe_tabs/`; the add-recipe wizard is `AddRecipeWizard.jsx` with its steps in `components/wizard/`; cooking mode is `CookingMode.jsx`.
+
+Logic without a screen of its own lives in `src/lib/`: parsing pasted ingredients and steps, unit conversion, supermarket aisles, the "what should I cook" suggestion, finding timers in step text, backups and the recipe template. Every file starts with a short comment saying what it does. `src/lib/i18n.js` holds all English and Dutch text; components fetch it with `useT()`. `src/lib/supabase.js` is the one Supabase client everything shares.
+
+The database lives in `supabase-schema.sql`, with later changes in `supabase/migrations/`. Tests are in `tests/` and use Node's built-in test runner. `public/setup.html` is the stand-alone setup wizard, and `docs/recipe-template.txt` is the template the AI import fills in.
+
+The only configuration the app needs is `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. Both end up inside the published app and are visible to anyone, which is fine: the anon key can only do what row-level security allows.
+
+## Getting set up
+
+First you need the code in a GitHub repository of your own. If you followed the Setup guide, Vercel already made one in your account. If you plan to send improvements back, make a **fork** instead: open [github.com/HoltropAF/myrecipes](https://github.com/HoltropAF/myrecipes) and click **Fork**. A fork stays linked to the original, so GitHub can offer **Sync fork** when there's something new, and you can propose changes with a pull request.
+
+Install **Node.js** (the LTS version from nodejs.org) and **Git** (from git-scm.com) with the default options. Open Terminal on a Mac or PowerShell on Windows and download your repository:
+
+```sh
+git clone https://github.com/YOUR_GITHUB_USERNAME/myrecipes.git
+cd myrecipes
+npm install
+```
+
+In the project folder, copy `.env.example` to a new file called `.env` and fill in your two Supabase values. This file stays on your computer and is never uploaded.
+
+```
+VITE_SUPABASE_URL=https://xxxxxxxx.supabase.co
+VITE_SUPABASE_ANON_KEY=eyJ...your key here...
+```
+
+## Making a change
+
+Start a branch, so your work stays apart from the live version until it's ready, and start the app:
+
+```sh
+git checkout -b my-change
+npm run dev
+```
+
+It prints a local address, usually `http://localhost:5173/`. Open it, edit a file, save, and the page updates within a second. Commit as you go with `git add .` and `git commit -m "what you changed"`. Push the branch with `git push -u origin my-change` and Vercel gives it its own preview address, separate from your live app, which is the easiest way to try it on your phone.
+
+Before you merge, run the same checks GitHub runs on every push:
+
+```sh
+npm run lint
+npm test
+npm run build
+```
+
+When you're happy, merge the branch into `main` and push. That updates your live app.
+
+Careful: the app on your computer talks to the same database as your live app. That's fine for layout work, but anything you delete is really deleted. For a safe playground, make a second free Supabase project, set it up the same way, and put its values in your `.env`.
+
+## Contributing
+
+Bug fixes, clearer wording, better Dutch, more supermarket words for the aisle sorter and more entries for the ingredient dictionary are always welcome. Open a pull request from your fork, or start with an [issue](https://github.com/HoltropAF/myrecipes/issues) to talk an idea through; for anything big, an issue first saves you building something that doesn't fit. Keep changes small and focused, and keep text in both languages in `i18n.js`.
+
+myrecipes is released under the MIT licence, so you're also free to take your copy in your own direction. If something breaks along the way, [[Troubleshooting]] covers failed deploys and the most common database hiccups.

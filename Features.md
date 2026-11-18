@@ -1,0 +1,89 @@
+## Home: deciding what to cook
+
+<img src="images/home.png" align="right" hspace="14" width="260" alt="The recipe index on Home: 1 Can't decide?, 2 Kitchen stats">
+
+Home is the page for when you're hungry rather than browsing. **Can't decide?** **(1)** asks what kind of thing you're after and then picks one recipe for you, based on the time of day and what you haven't cooked in a while. Don't like it? Ask for another one. **Kitchen stats** **(2)** opens your stats. Signed in, Home also has shortcuts to add a recipe, import one, log a cook, and jot down a bug or idea for later.
+
+<br clear="all">
+
+<img src="images/decide.png" align="left" hspace="14" width="380" alt="Can't decide: a. choose dinner, breakfast or a drink; b. the suggestion with Another one and Yes, this one">
+
+The suggestion takes a short moment on purpose; an instant answer feels random. Tap **Yes, this one** and the recipe opens, ready to cook.
+
+<br clear="all">
+
+## Recipes: your cookbook
+
+<img src="images/recipes-find.png" align="right" hspace="14" width="260" alt="The top of the Recipes tab: 1 Dopamine Menu, 2 search, 3 Filters, 4 sorting, 5 grouped view">
+
+The Recipes tab holds everything you've saved. The **Dopamine Menu** **(1)** is a shelf of recipes that never let you down. Make it a collection by that name and fill it yourself, or let the app suggest one from the dishes you cook often and rate well.
+
+Search **(2)** looks through titles, notes and tags, or through ingredients if you set that in Settings, which is handy for "what can I do with this leftover courgette". **Filters** **(3)** narrow the list down by meal type, tag, diet or favourites. You can sort **(4)** by newest, name, category or when you last cooked something, and switch **(5)** between a list, a grid and a cookbook view with categories as binder tabs.
+
+Collections are your own groupings, like "Weeknight" or "For guests", each with an emoji. A recipe can sit in several. If you have versions of the same dish, select them with **+ → Group recipes**: *link* keeps them as separate recipes shown as one card, and *merge* folds them into one recipe with variants.
+
+<br clear="all">
+
+<img src="images/filters.png" align="left" hspace="14" width="250" alt="The Filters sheet with meal types, tags, diets and the Show button">
+
+Diet and allergen labels are worked out from the ingredients, using the shared ingredient dictionary. They're a helpful first look, never a guarantee, which is why the app asks you to double-check before you rely on them.
+
+<br clear="all">
+
+## A recipe, tab by tab
+
+![A recipe's tabs: a. Info with time, servings and times logged; b. Ingredients with 1 servings, 2 metric or US units, 3 add to shopping list; c. Steps with 1 Start cooking; d. Storage with fridge, freezer, reheat and prep-ahead notes](images/recipe-tabs.png)
+
+Every recipe opens on **Info** (a): how long it takes, how many it serves, how often you've made it, its allergen labels and any variants. **Ingredients** (b) scales with the servings buttons **(1)**, converts between grams and cups with **g / ml** **(2)**, and sends everything to your shopping list with **Add to list** **(3)**. **Steps** (c) shows the method, with **Start cooking** **(1)** to switch to cooking mode. **Log** keeps every time you cooked it, with a thumbs up or down and a note. **Storage** (d) tells you how long it keeps in the fridge, whether it freezes, how to reheat it and what you can prepare ahead.
+
+## Cooking mode
+
+<img src="images/cooking.png" align="right" hspace="14" width="200" alt="Cooking mode: 1 Exit, 2 Back, 3 Next">
+
+Cooking mode shows one step at a time in big letters, so you can read it from across the counter. The screen stays on while it's open. When a step mentions a time, like "simmer for 20 minutes", a timer button appears; you can run several at once for the rice, the oven and the sauce. Oven temperatures follow your unit setting. **Next** **(3)** and **Back** **(2)** move through the steps and **Exit** **(1)** leaves; at the end the app offers to log the cook.
+
+<br clear="all">
+
+## Adding recipes without typing
+
+There are three ways to add a recipe. The **wizard** under **+ → Add recipe** takes you through name, ingredients, steps and extras; paste whole blocks of text and it sorts out the amounts, units and numbering for you. Adding a photo is optional; a button searches Google Images for the dish if you want a picture to save.
+
+**Import recipe** turns a link into a recipe with help from an AI chatbot you already use, such as ChatGPT, Claude or Gemini. Paste the link to a recipe page or cooking video and tap **Create and copy prompt**. Paste that prompt into your chatbot; it reads the page and gives back a filled-in recipe file. Upload that file in the same screen and the app shows a preview, skips anything you already have, and saves the rest. The app itself never talks to the chatbot, so you stay in control of what you share.
+
+You can also fill in the plain-text recipe template yourself, which is a quick way to move a stack of recipes in at once.
+
+## The shopping list
+
+<img src="images/list.png" align="left" hspace="14" width="230" alt="The shopping list: 1 add an item, 2 sort by type, recipe or A–Z, 3 auto-hide checked items">
+
+Type anything in the box at the top **(1)**, or send a whole recipe's ingredients from its Ingredients tab. The list sorts itself into supermarket aisles, bread and bakery, dairy and eggs, fruit and veg and so on, in English and Dutch. If two recipes both need onions, they're added together instead of listed twice. Switch **(2)** to see the list per recipe or simply A–Z.
+
+Tick things off as you shop. A ticked item lingers for a few seconds before it disappears, so a mis-tap is easy to undo, and **Auto-hide** **(3)** decides whether ticked items hide by themselves. Staples you always have at home, like salt and oil, can be skipped automatically.
+
+<br clear="all">
+
+## Meal Prep: one day at a time
+
+<img src="images/plan.png" align="right" hspace="14" width="420" alt="The week planner: a. the week strip with 1 days, 2 Add a recipe, 3 Other plan; b. the What's the plan? sheet with Eating out, Takeaway, Dinner with friends and Leftovers">
+
+Meal Prep is a calm week planner. Pick a day **(1)** and give it a recipe **(2)**, or a different kind of plan **(3)**: eating out, takeaway, dinner with friends, leftovers or anything you type. Days can hold more than one thing and a recipe can cover several days, which is how leftovers work.
+
+Recipes you add to the shopping list are remembered in a small inbox, "Recipes to plan", so you can still give them a day later. Scroll down for the rest of the week.
+
+<br clear="all">
+
+## Stats
+
+<img src="images/stats.png" align="left" hspace="14" width="220" alt="Kitchen stats: recipes, cooks logged, recipes tried and never made, recipes per category and the most cooked list">
+
+Kitchen stats counts what's in your cookbook and what actually ends up on the table: how many cooks you've logged, how many recipes you've tried and how many you've never made, your recipes per category, and your most-cooked dishes. It's a nice way to rediscover forgotten gems.
+
+<br clear="all">
+
+## Settings
+
+Settings has a search box, so you rarely need to hunt. **Appearance** covers light, dark or automatic theme, the colour palette and the icon on the Home button. **Recipes** covers metric or US units, the default view, whether search looks at titles or ingredients, and which category the cookbook opens on. **Tags** lets you tidy up your tags and the shared allergen dictionary. **Backup & export** makes a full backup, a PDF cookbook, or reads a backup back in; see [[Using the app]]. At the bottom you'll find how much space the app takes on your device, which version you're running, and a button to check for updates.
+
+## Everywhere, also offline
+
+myrecipes installs on your home screen and keeps its own files on the device, so it opens even with a poor connection and shows the recipes it loaded last time. Saving changes needs a connection. When a new version is out, a small banner offers to update; tap it and the app reloads.
