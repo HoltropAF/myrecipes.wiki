@@ -24,7 +24,7 @@ The app keeps a copy of your last recipe list in the browser's storage, per acco
 
 Logic without a screen of its own lives in `src/lib/`: parsing pasted ingredients and steps, unit conversion, supermarket aisles, the "what should I cook" suggestion, finding timers in step text, backups and the recipe template. Every file starts with a short comment saying what it does. `src/lib/i18n.js` holds all English and Dutch text; components fetch it with `useT()`. `src/lib/supabase.js` is the one Supabase client everything shares.
 
-The database lives in `supabase-schema.sql`, with later changes in `supabase/migrations/`. Tests are in `tests/` and use Node's built-in test runner. `public/setup.html` is the stand-alone setup wizard, and `docs/recipe-template.txt` is the template the AI import fills in.
+The whole database setup is one file, `supabase-schema.sql`: tables, row-level security, the tag triggers, the photo bucket and a starter dictionary. It is safe to run again on an existing database. `supabase/migrations/` keeps the history of individual changes, all of which are already folded into that file; when you change the database, add a migration and update the schema file too. Tests are in `tests/` and use Node's built-in test runner. `public/setup.html` is the stand-alone setup wizard, and `docs/recipe-template.txt` is the template the AI import fills in.
 
 The only configuration the app needs is `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. Both end up inside the published app and are visible to anyone, which is fine: the anon key can only do what row-level security allows.
 

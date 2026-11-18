@@ -7,10 +7,8 @@ The one thing to arrange first is a free **GitHub** account at [github.com/signu
 ## 1. Create your database
 
 1. Go to **supabase.com**, sign in, and click **New project**. Name it `myrecipes`, choose any database password, and create it. It takes a couple of minutes.
-2. Open [supabase-schema.sql](https://github.com/HoltropAF/myrecipes/blob/main/supabase-schema.sql), copy everything using the copy button at the top right, paste it into Supabase's **SQL Editor** and click **Run**.
-3. Do the same for each file in the [supabase/migrations](https://github.com/HoltropAF/myrecipes/tree/main/supabase/migrations) folder, oldest first. They add newer parts, like recipe groups and storage notes.
-4. Open **Storage**, click **New bucket**, name it `recipe-photos`, switch on **Public bucket** and create it. That's where your recipe photos go.
-5. Open **Project Settings → API** and keep that page open. You need the **Project URL** and the **anon public** key in a moment.
+2. Open [supabase-schema.sql](https://github.com/HoltropAF/myrecipes/blob/main/supabase-schema.sql), copy everything using the copy button at the top right, paste it into Supabase's **SQL Editor** and click **Run**. You should see "Success. No rows returned". This one script sets up everything: the tables, the privacy rules, the storage for recipe photos and a starter list of ingredients for the allergen labels.
+3. Open **Project Settings → API** and keep that page open. You need the **Project URL** and the **anon public** key in a moment.
 
 ## 2. Put your app online
 

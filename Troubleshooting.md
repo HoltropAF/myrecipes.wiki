@@ -22,8 +22,8 @@
 
 **The app says it can't reach the database, or shows nothing.** Free Supabase projects go to sleep after a week without visits. Sign in at supabase.com, open your project and click **Restore project**; after a minute, reload the app. The [[Setup guide]] explains how to keep it awake.
 
-**Saving a recipe fails with a message about a missing column or table.** Part of the database script hasn't been run. Run `supabase-schema.sql` and then each file in the `supabase/migrations` folder, oldest first, in Supabase's SQL Editor. See the [[Setup guide]].
+**Saving a recipe fails with a message about a missing column or table.** Your database is missing a newer part of the setup script. Run [supabase-schema.sql](https://github.com/HoltropAF/myrecipes/blob/main/supabase-schema.sql) again in Supabase's SQL Editor. It's safe to run on a database that's already in use: it only adds what's missing and never touches your recipes.
 
-**Photos don't upload.** The `recipe-photos` storage bucket is missing. Create it in Supabase under **Storage → New bucket**, name it exactly `recipe-photos` and make it public.
+**Photos don't upload.** Check in Supabase under **Storage** that a bucket called `recipe-photos` exists and is public. If it isn't there, running `supabase-schema.sql` again creates it.
 
 **My Vercel deploy failed.** Open the failed deployment in Vercel and read the last red lines of the build log. The usual cause is a missing `VITE_SUPABASE_URL` or `VITE_SUPABASE_ANON_KEY`; add them under **Settings → Environment Variables** and redeploy. The [[Developer guide]] covers reading errors in more depth.
