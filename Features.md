@@ -40,7 +40,7 @@ Diet and allergen labels are worked out from the ingredients, using the shared i
 
 ![A recipe's tabs: a. Info with time, servings and times logged; b. Ingredients with 1 servings, 2 metric or US units, 3 add to shopping list; c. Steps with 1 Start cooking; d. Storage with fridge, freezer, reheat and prep-ahead notes](images/recipe-tabs.png)
 
-Every recipe opens on **Info** (a): how long it takes, how many it serves, how often you've made it, its allergen labels and any variants. **Ingredients** (b) scales with the servings buttons **(1)**, converts between grams and cups with **g / ml** **(2)**, and sends everything to your shopping list with **Add to list** **(3)**. **Steps** (c) shows the method, with **Start cooking** **(1)** to switch to cooking mode. **Log** keeps every time you cooked it, with a thumbs up or down and a note. **Storage** (d) tells you how long it keeps in the fridge, whether it freezes, how to reheat it and what you can prepare ahead.
+Every recipe opens on **Info** (a): how long it takes, how many it serves, how often you've made it, its allergen labels and any variants. **Ingredients** (b) scales with the servings buttons **(1)**, converts between grams and cups with **g / ml** **(2)**, and sends everything to your shopping list with **Add to list** **(3)**. **Steps** (c) shows the method, with **Start cooking** **(1)** to switch to cooking mode. **Log** keeps every time you cooked it, with a thumbs up or down and a note. **Storage** (d) tells you how long it keeps in the fridge, whether it freezes, how to reheat it and what you can prepare ahead. Tap the heart at the top of any recipe to make it a favourite; **Filters → Favourites only** then shows just those.
 
 ## Cooking mode
 
