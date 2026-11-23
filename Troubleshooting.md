@@ -10,6 +10,8 @@
 
 **A 💤 bar says the recipe database isn't answering.** The app can reach the internet but not the database behind it, usually because a free Supabase project has gone to sleep. Your recipes from last time stay visible; tap **Try again** in a minute. On the shared app that's for the maintainer to fix; on your own copy, see below.
 
+**Get recipe says it can't read the site.** Either the page doesn't carry the standard recipe data (common for Instagram, TikTok, YouTube, Pinterest and some smaller sites), or the site blocks automatic visits or sits behind a login. Use **Open in ChatGPT** or **Open in Claude** on the same screen instead, and paste the answer back.
+
 **I see "a new version is available".** Tap the banner; the app reloads with the update. If a screen ever goes blank right after an update, close the app fully and open it again.
 
 **A saved change disappeared.** Saving needs a connection. If you were offline, the app shows an error rather than pretending; make the change again once you're back online.

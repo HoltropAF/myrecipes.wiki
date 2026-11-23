@@ -24,7 +24,9 @@ On the Recipes, List and Meal Prep tabs a round **+** button floats above the ba
 
 ## Your first recipe
 
-Tap **+** and choose **Add recipe**. A short wizard walks you through it: a name, the ingredients, the steps, and a few optional extras like a photo, a category and the cooking time. You don't have to type ingredients one by one: paste a whole list and the app splits it into amounts, units and names, in English or Dutch. Steps work the same way, numbers and all. [[Features]] describes the other ways in, including importing from a website with an AI chatbot.
+Tap **+** and choose **Add recipe**. A short wizard walks you through it: a name, the ingredients, the steps, and a few optional extras like a photo, a category and the cooking time. You don't have to type ingredients one by one: paste a whole list and the app splits it into amounts, units and names, in English or Dutch. Steps work the same way, numbers and all. 
+
+**Don't feel like typing?** Use **Import recipe** instead (on Home or in the **+** menu): paste a link to the recipe, tap **Get recipe**, check the preview and tap **Import**. That works for most recipe websites. For a video or an Instagram post, tap **Open in ChatGPT** or **Open in Claude** on the same screen and paste the chatbot's answer back. [[Features]] explains both.
 
 When you've cooked something, tap **Done** at the end of cooking mode, or **Log a cook** on Home, and give it a thumbs up or down and a note. That log is what powers your stats, the Dopamine Menu and the app's suggestions, so it gets more useful the more you use it.
 

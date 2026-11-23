@@ -6,9 +6,9 @@ The first half explains where everything runs and where your recipes live. The s
 
 ![System map: the myrecipes app on your device, Supabase, Vercel, GitHub and the outside services it uses](images/system-map.png)
 
-The app runs on your phone or in your browser. It's a web app that installs like a normal app; a service worker keeps its files on the device so it opens quickly and without a good connection. **Supabase** is the home of your account and your data: it signs you in by emailing a link, keeps your recipes, lists and plans in a Postgres database, and stores recipe photos. **Vercel** does nothing more than serve the built app and the setup wizard; myrecipes has no server functions of its own, so there are no secret keys to look after. The code lives on GitHub, where every push runs the checks and Vercel publishes the new version.
+The app runs on your phone or in your browser. It's a web app that installs like a normal app; a service worker keeps its files on the device so it opens quickly and without a good connection. **Supabase** is the home of your account and your data: it signs you in by emailing a link, keeps your recipes, lists and plans in a Postgres database, and stores recipe photos. **Vercel** serves the built app and the setup wizard, and runs one small server function, `api/recipe-from-link.js`, that reads a recipe website for the import screen (a browser isn't allowed to read other sites itself). It needs no key, so there are no secrets to look after. The code lives on GitHub, where every push runs the checks and Vercel publishes the new version.
 
-Everything else ships with the app itself: the fonts are in `public/fonts/` and the demo cookbook's photos in `public/demo/`, so opening the app or the guest demo contacts no one but Vercel and Supabase. The only outside sites are ones you choose to open: the photo button in the wizard starts a Google Images search in a new tab. The AI import never talks to an AI service at all: the app builds a prompt, you paste it into your own chatbot, and you bring the resulting file back.
+Everything else ships with the app itself: the fonts are in `public/fonts/` and the demo cookbook's photos in `public/demo/`, so opening the app or the guest demo contacts no one but Vercel and Supabase. The only outside sites are ones you choose: **Get recipe** on the import screen has the server function fetch the recipe page you pasted, and the photo button in the wizard starts a Google Images search in a new tab. The function reads the schema.org recipe data most sites embed for search engines (`src/lib/recipeFromPage.js`) and returns it as the plain-text import template, never the page itself. It only fetches public http(s) addresses, never private or internal ones, and gives up after 9 seconds or 3 MB. It says honestly who it is, so sites that block automatic visitors stay blocked; that's what the chatbot route is for. The chatbot import never talks to an AI service from the app: it opens ChatGPT or Claude with the prompt filled in, and you paste the answer back.
 
 ## Where your data lives
 
@@ -56,7 +56,7 @@ git checkout -b my-change
 npm run dev
 ```
 
-It prints a local address, usually `http://localhost:5173/`. Open it, edit a file, save, and the page updates within a second. Commit as you go with `git add .` and `git commit -m "what you changed"`. Push the branch with `git push -u origin my-change` and Vercel gives it its own preview address, separate from your live app, which is the easiest way to try it on your phone.
+It prints a local address, usually `http://localhost:5173/`. `npm run dev` doesn't run the server function, so **Get recipe** says it can't read the site; to try that part locally, run `npx vercel dev` instead. Open it, edit a file, save, and the page updates within a second. Commit as you go with `git add .` and `git commit -m "what you changed"`. Push the branch with `git push -u origin my-change` and Vercel gives it its own preview address, separate from your live app, which is the easiest way to try it on your phone.
 
 Before you merge, run the same checks GitHub runs on every push:
 

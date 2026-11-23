@@ -52,11 +52,17 @@ Cooking mode shows one step at a time in big letters, so you can read it from ac
 
 ## Adding recipes without typing
 
-There are three ways to add a recipe. The **wizard** under **+ → Add recipe** takes you through name, ingredients, steps and extras; paste whole blocks of text and it sorts out the amounts, units and numbering for you. Adding a photo is optional; a button searches Google Images for the dish if you want a picture to save.
+Typing recipes over is nobody's favourite job, so there are easier ways in. Open **Import recipe** (on Home, in the **+** menu, or from the *Don't feel like typing?* link at the start of the Add recipe wizard) and paste a link.
 
-**Import recipe** turns a link into a recipe with help from an AI chatbot you already use, such as ChatGPT, Claude or Gemini. Paste the link to a recipe page or cooking video and tap **Create and copy prompt**. Paste that prompt into your chatbot; it reads the page and gives back a filled-in recipe file. Upload that file in the same screen and the app shows a preview, skips anything you already have, and saves the rest. The app itself never talks to the chatbot, so you stay in control of what you share.
+**From a recipe website: Get recipe.** Most recipe sites and food blogs also publish their recipe inside the page in a standard format meant for search engines. The app reads that and shows you the recipe straight away: name, ingredients with amounts and units, steps, servings, time and the source link. No AI is involved and it costs nothing. It doesn't work with Instagram, TikTok, YouTube or Pinterest, with pages behind a login or paywall, or with sites that block automatic visits. Amounts are copied as the site wrote them, so give the preview a quick look.
 
-You can also fill in the plain-text recipe template yourself, which is a quick way to move a stack of recipes in at once.
+**From a video, Instagram or anything else: your own AI chatbot.** Tap **Create prompt**, then **Open in ChatGPT** or **Open in Claude**. The chat opens with the instructions already filled in (if not, they're on your clipboard, so just paste). It reads the link and answers with the recipe in the app's template; copy that answer, paste it into the box at the bottom of the import screen and tap **Preview pasted recipe**. Any other chatbot works too. The app never talks to the chatbot itself, so you stay in charge of what you share.
+
+Whichever way you came in, you see a preview first. Recipes you already have are unticked so you don't get doubles, and nothing is saved until you tap **Import**.
+
+The **wizard** under **+ → Add recipe** is there for your own recipes: name, ingredients, steps and extras. Paste whole blocks of text and it sorts out the amounts, units and numbering for you. Adding a photo is optional; a button searches Google Images for the dish if you want a picture to save.
+
+You can also fill in the plain-text recipe template yourself, which is a quick way to move a stack of recipes in at once. If you use Claude Code, the repository has an `import-recipe` skill (in `skills/`) that does the chatbot route in one go.
 
 ## The shopping list
 
