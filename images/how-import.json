@@ -1,0 +1,12 @@
+{
+  "aria": "How importing a recipe works: paste a link, Get recipe reads it from recipe websites, you check the preview and tap Import; for a video or Instagram post you ask ChatGPT or Claude instead and paste its answer back",
+  "accent": {"light": "#9c3525", "dark": "#e2624a"},
+  "steps": [
+    {"tag": "START", "title": "paste", "lines": ["A link, or a", "chatbot's answer."]},
+    {"tag": "1", "title": "get", "lines": ["Reads recipe", "sites for free."], "focus": true},
+    {"tag": "2", "title": "preview", "lines": ["Check it first.", "No doubles."]},
+    {"tag": "DONE", "title": "import", "lines": ["In your", "cookbook."], "final": true}
+  ],
+  "loop": {"from": "1", "to": "START", "label": "video or Instagram: ask ChatGPT or Claude"},
+  "arrow_labels": {"DONE": "ok"}
+}

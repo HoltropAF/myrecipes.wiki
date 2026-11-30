@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1088" height="340" viewBox="0 0 1088 340" role="img" aria-label="How importing a recipe works: paste a link, Get recipe reads it from recipe websites, you check the preview and tap Import; for a video or Instagram post you ask ChatGPT or Claude instead and paste its answer back">
+<rect x="0" y="78" width="200" height="170" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="22" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#e2624a">START</text>
+<text x="22" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="700" fill="#e6edf3">paste</text>
+<text x="22" y="190" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9da7b3">A link, or a</text>
+<text x="22" y="214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9da7b3">chatbot's answer.</text>
+<rect x="296" y="78" width="200" height="170" rx="16" fill="#161b22" stroke="#e2624a" stroke-width="2"/>
+<text x="318" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#e2624a">1</text>
+<text x="318" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="700" fill="#e6edf3">get</text>
+<text x="318" y="190" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9da7b3">Reads recipe</text>
+<text x="318" y="214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9da7b3">sites for free.</text>
+<rect x="592" y="78" width="200" height="170" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="614" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#e2624a">2</text>
+<text x="614" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="700" fill="#e6edf3">preview</text>
+<text x="614" y="190" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9da7b3">Check it first.</text>
+<text x="614" y="214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9da7b3">No doubles.</text>
+<rect x="888" y="78" width="200" height="170" rx="16" fill="#e2624a" stroke="#e2624a" stroke-width="2"/>
+<text x="910" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#0d1117">DONE</text>
+<text x="910" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="700" fill="#0d1117">import</text>
+<text x="910" y="190" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#0d1117">In your</text>
+<text x="910" y="214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#0d1117">cookbook.</text>
+<line x1="200" y1="161" x2="287" y2="161" stroke="#6e7681" stroke-width="2"/><path d="M286,155 L296,161 L286,167 Z" fill="#6e7681"/>
+<line x1="496" y1="161" x2="583" y2="161" stroke="#6e7681" stroke-width="2"/><path d="M582,155 L592,161 L582,167 Z" fill="#6e7681"/>
+<line x1="792" y1="161" x2="879" y2="161" stroke="#e2624a" stroke-width="2"/><path d="M878,155 L888,161 L878,167 Z" fill="#e2624a"/>
+<text x="840.0" y="147" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e2624a">ok</text>
+<path d="M396.0,248 C396.0,294 100.0,294 100.0,260" fill="none" stroke="#e2624a" stroke-width="2"/><path d="M94.0,262 L100.0,251 L106.0,262 Z" fill="#e2624a"/>
+<text x="248.0" y="304" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e2624a">video or Instagram: ask ChatGPT or Claude</text>
+</svg>

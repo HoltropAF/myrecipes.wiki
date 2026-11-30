@@ -54,6 +54,13 @@ Cooking mode shows one step at a time in big letters, so you can read it from ac
 
 Typing recipes over is nobody's favourite job, so there are easier ways in. Open **Import recipe** (on Home, in the **+** menu, or from the *Don't feel like typing?* link at the start of the Add recipe wizard) and paste a link.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/how-import-dark.svg">
+    <img src="images/how-import-light.svg" width="880" alt="Importing a recipe: paste a link, Get recipe reads it from recipe websites, check the preview and tap Import; for a video or Instagram post, ask ChatGPT or Claude and paste its answer instead">
+  </picture>
+</p>
+
 **From a recipe website: Get recipe.** Most recipe sites and food blogs also publish their recipe inside the page in a standard format meant for search engines. The app reads that and shows you the recipe straight away: name, ingredients with amounts and units, steps, servings, time, the source link and the dish's photo. When the site has a photo for a step, that comes along too and shows up under the step in cooking mode, which is handy for "what should this look like now?". The photos stay on the recipe's own website and are shown from there, so if the site ever removes one, it quietly disappears from your recipe. No AI is involved and it costs nothing. It doesn't work with Instagram, TikTok, YouTube or Pinterest, with pages behind a login or paywall, or with sites that block automatic visits. Amounts are copied as the site wrote them, so give the preview a quick look.
 
 **From a video, Instagram or anything else: your own AI chatbot.** Tap **Create prompt**, then **Open in ChatGPT** or **Open in Claude**. The chat opens with the instructions already filled in (if not, they're on your clipboard, so just paste). It reads the link and answers with the recipe in the app's template; copy that answer, paste it into the box at the bottom of the import screen and tap **Preview pasted recipe**. Any other chatbot works too. The app never talks to the chatbot itself, so you stay in charge of what you share.
