@@ -26,13 +26,25 @@ The suggestion takes a short moment on purpose; an instant answer feels random. 
 
 ## Recipes: your cookbook
 
-<img src="images/recipes-find.png" align="right" hspace="14" width="260" alt="The top of the Recipes tab: 1 Dopamine Menu, 2 search, 3 Filters, 4 sorting, 5 grouped view">
+<img src="images/recipes-find.png" align="right" hspace="14" width="260" alt="The top of the Recipes tab: 1 the Dopamine Menu collection, 2 search, 3 Filters, 4 sorting, 5 Linked first, 6 grouped view, 7 the Name and Ingredient chips">
 
-The Recipes tab holds everything you've saved. The **Dopamine Menu** **(1)** is a shelf of recipes that never let you down. Make it a collection by that name and fill it yourself, or let the app suggest one from the dishes you cook often and rate well.
+The Recipes tab holds everything you've saved. Your collections sit in a row at the top, and the **Dopamine Menu** **(1)** is the one for recipes that never let you down. Make it a collection by that name and fill it yourself, or let the app suggest one from the dishes you cook often and rate well.
 
-Search **(2)** looks through titles, notes and tags. The **Name** and **Ingredient** chips **(6)** under it switch between searching by name and by ingredient, which is handy for "what can I do with this leftover courgette". **Filters** **(3)** narrow the list down by meal type, tag, diet or favourites. You can sort **(4)** by newest, name, category or when you last cooked something, and switch **(5)** between a list, a grid and a cookbook view with categories as binder tabs.
+Search **(2)** looks through titles, notes and tags. The **Name** and **Ingredient** chips **(7)** under it switch between searching by name and by ingredient, which is handy for "what can I do with this leftover courgette". **Filters** **(3)** narrow the list down by meal type, tag, diet or favourites.
 
-Collections are your own groupings, like "Weeknight" or "For guests", each with an emoji. A recipe can sit in several. If you have versions of the same dish, select them with **+ → Group recipes**: *link* keeps them as separate recipes shown as one card, and *merge* folds them into one recipe with variants.
+The drop-down **(4)** sorts the list. There are eleven ways: recently added, oldest first, name A–Z, name Z–A, category, last cooked, not cooked for longest, most cooked, best rated, favourites first and cooking time (shortest first). *Best rated* counts the thumbs up and down you gave when logging a cook. Recipes with nothing to sort on, like a dish you've never cooked under *Last cooked*, go to the end; *Not cooked for longest* does the opposite and starts with the dishes you've never made. Sorting by **Category** splits the list into categories, with a row of buttons to jump to one.
+
+Recipes you've linked (**+ → Group recipes**) can be shown as one card each. The button next to the drop-down **(6)** turns that on and off. **Linked first** **(5)** goes a step further: it is off until you tap it, and then it puts the linked cards above your single recipes. In a normal sort you get a *Linked recipes* block followed by *Other recipes*. When you sort by category, the linked cards come first inside each category instead. A linked card moves as one: the name sorts use the name of the link, and the other sorts look at all its recipes together, for example the newest one or the shortest cooking time. When search or filters match only some of the recipes in a link, its card still shows up and says how many match, like "1 of 2 match".
+
+The app remembers your sort, the grouped view and Linked first on the device you're using, so they are still there next time. They aren't synced to your other devices.
+
+<br clear="all">
+
+<img src="images/collection-edit.png" align="left" hspace="14" width="300" alt="Editing a collection: 1 the emoji, 2 the name, 3 Save, 4 Delete collection">
+
+Collections are your own groupings, like "Weeknight" or "For guests", each with an emoji. A recipe can sit in several. Tap a collection to see only its recipes, and a link **✎ Edit collection** appears below the row. In the editor you can pick another emoji **(1)**, rename it **(2)** and tap **Save** **(3)**; recipes follow the new name by themselves. Names have to be unique and at most 40 characters. **Delete collection** **(4)** asks you to confirm first and removes only the collection: its recipes stay in your cookbook. The Dopamine Menu keeps its name, because the shelf looks for it by that name, but you can still change its emoji. If you have versions of the same dish, select them with **+ → Group recipes**: *link* keeps them as separate recipes shown as one card, and *merge* folds them into one recipe with variants.
+
+<br clear="all">
 
 <br clear="all">
 
