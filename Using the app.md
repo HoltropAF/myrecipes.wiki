@@ -16,7 +16,7 @@ To keep the app on your phone like a normal app, open it in your browser and cho
 
 <img src="images/tab-bar.png" align="left" hspace="14" width="330" alt="The bottom bar: 1 Recipes, 2 List, 3 Home, 4 Meal Prep, 5 Settings">
 
-Everything hangs off the bar at the bottom. **Recipes** **(1)** is your cookbook. **List** **(2)** is the shopping list. The round button in the middle **(3)** takes you Home, where the app helps you choose what to cook. **Meal Prep** **(4)** is the week planner, and **Settings** **(5)** holds your preferences and backups.
+Everything hangs off the bar at the bottom. **Recipes** **(1)** is your cookbook. **List** **(2)** is the shopping list. The round button in the middle **(3)** takes you Home, a notebook page with tonight's plan and your short lists, where the **⋯** button opens the kitchen tools to help you choose what to cook. **Meal Prep** **(4)** is the week planner, and **Settings** **(5)** holds your preferences and backups.
 
 On the Recipes, List and Meal Prep tabs a round **+** button floats above the bar. It's the quickest way to add a recipe, import one from a website, group recipes together, or log something you cooked. On Android the back gesture closes whatever sheet is open first, so you never accidentally leave the app.
 
@@ -26,13 +26,13 @@ On the Recipes, List and Meal Prep tabs a round **+** button floats above the ba
 
 Tap **+** and choose **Add recipe**. A short wizard walks you through it: a name, the ingredients, the steps, and a few optional extras like a photo, a category and the cooking time. You don't have to type ingredients one by one: paste a whole list and the app splits it into amounts, units and names, in English or Dutch. Steps work the same way, numbers and all. 
 
-**Don't feel like typing?** Use **Import recipe** instead (on Home or in the **+** menu): paste a link to the recipe, tap **Get recipe**, check the preview and tap **Import**. That works for most recipe websites. For a video or an Instagram post, tap **Open in ChatGPT** or **Open in Claude** on the same screen and paste the chatbot's answer back. [[Features]] explains both.
+**Don't feel like typing?** Use **Import recipe** instead (on Home under **⋯ Kitchen tools**, or in the **+** menu): paste a link to the recipe, tap **Get recipe**, check the preview and tap **Import**. That works for most recipe websites. For a video or an Instagram post, tap **Open in ChatGPT** or **Open in Claude** on the same screen and paste the chatbot's answer back. [[Features]] explains both.
 
-When you've cooked something, tap **Done** at the end of cooking mode, or **Log a cook** on Home, and give it a thumbs up or down and a note. That log is what powers your stats, the Dopamine Menu and the app's suggestions, so it gets more useful the more you use it.
+When you've cooked something, tap **Done** at the end of cooking mode, or **Log a cook** (on Home under **⋯ Kitchen tools**, or in the **+** menu), and give it a thumbs up or down and a note. That log is what powers your stats, the Dopamine Menu and the app's suggestions, so it gets more useful the more you use it.
 
 ## Keeping your recipes safe
 
-Your cookbook is stored online, so a new phone or a cleared browser costs you nothing: sign in and it's all there. Still, it's yours, so you can take it with you. In **Settings → Backup & export**:
+Your cookbook is stored online, so a new phone or a cleared browser costs you nothing: sign in and it's all there. Still, it's yours, so you can take it with you. In **Settings → Data**:
 
 - **Full backup** downloads one file with everything: recipes, cook log, shopping list, meal plans, collections and preferences.
 - **Printable cookbook** builds a nicely laid out PDF of your recipes, through your browser's print dialog.

@@ -36,7 +36,7 @@ Sign-in works by emailing you a link, and Supabase needs to know where that link
 
 That's it. Open your address, enter your email and tap the link you receive. To put the app on your phone, open the address there and choose **Add to Home screen**.
 
-Moving over from the shared app? In the shared app, go to **Settings → Backup & export** and download a **Full backup**. In your own copy, use **Import a backup** on the same screen and choose that file.
+Moving over from the shared app? In the shared app, go to **Settings → Data** and download a **Full backup**. In your own copy, use **Import a backup** on the same screen and choose that file.
 
 ## Keeping your database awake
 

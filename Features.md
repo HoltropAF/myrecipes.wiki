@@ -1,8 +1,14 @@
 ## Home: deciding what to cook
 
-<img src="images/home.png" align="right" hspace="14" width="260" alt="The recipe index on Home: 1 Can't decide?, 2 What can I make?, 3 Kitchen stats">
+<img src="images/home.png" align="right" hspace="14" width="260" alt="The recipe index on Home, a notebook page: 1 Tonight, 2 In the fridge, 3 Almost ready, 4 the ⋯ Kitchen tools button">
 
-Home is the page for when you're hungry rather than browsing. **Can't decide?** **(1)** asks what kind of thing you're after and then picks one recipe for you, based on the time of day and what you haven't cooked in a while. Don't like it? Ask for another one. **What can I make?** **(2)** works the other way round, from what's in your fridge. **Kitchen stats** **(3)** opens your stats. Signed in, Home also has shortcuts to add a recipe, import one, log a cook, and jot down a bug or idea for later.
+Home is the page for when you're hungry rather than browsing, and it looks like a page from a recipe notebook. **Tonight** **(1)** shows what you have planned for today; tap it to open the recipe, or the planner if the plan is something else, like eating out. **In the fridge** **(2)** is your own short list of what's in the fridge: link recipes to it, or add a plain food item. **Almost ready** **(3)** is for recipes that are nearly there: add a recipe and note the one or two things you still need to buy. Tap the pencil next to a list to edit it, and rename both lists in Settings under **App → Titles on the main page**.
+
+The tools live behind the **⋯** button **(4)** at the top right, which opens **Kitchen tools**:
+
+<img src="images/kitchen-tools.png" align="left" hspace="14" width="300" alt="The Kitchen tools sheet: 1 Meal planner, 2 Can't decide?, 3 What can I make?, 4 Kitchen stats">
+
+**Meal planner** **(1)** opens the week planner. **Can't decide?** **(2)** asks what kind of thing you're after and then picks one recipe for you, based on the time of day and what you haven't cooked in a while. Don't like it? Ask for another one. **What can I make?** **(3)** works the other way round, from what's in your fridge. **Kitchen stats** **(4)** opens your stats. Signed in, the sheet also has shortcuts to add a recipe, import one, log a cook, and jot down a bug or idea for later.
 
 <br clear="all">
 
@@ -24,7 +30,7 @@ The suggestion takes a short moment on purpose; an instant answer feels random. 
 
 The Recipes tab holds everything you've saved. The **Dopamine Menu** **(1)** is a shelf of recipes that never let you down. Make it a collection by that name and fill it yourself, or let the app suggest one from the dishes you cook often and rate well.
 
-Search **(2)** looks through titles, notes and tags, or through ingredients if you set that in Settings, which is handy for "what can I do with this leftover courgette". **Filters** **(3)** narrow the list down by meal type, tag, diet or favourites. You can sort **(4)** by newest, name, category or when you last cooked something, and switch **(5)** between a list, a grid and a cookbook view with categories as binder tabs.
+Search **(2)** looks through titles, notes and tags. The **Name** and **Ingredient** chips **(6)** under it switch between searching by name and by ingredient, which is handy for "what can I do with this leftover courgette". **Filters** **(3)** narrow the list down by meal type, tag, diet or favourites. You can sort **(4)** by newest, name, category or when you last cooked something, and switch **(5)** between a list, a grid and a cookbook view with categories as binder tabs.
 
 Collections are your own groupings, like "Weeknight" or "For guests", each with an emoji. A recipe can sit in several. If you have versions of the same dish, select them with **+ → Group recipes**: *link* keeps them as separate recipes shown as one card, and *merge* folds them into one recipe with variants.
 
@@ -40,7 +46,7 @@ Diet and allergen labels are worked out from the ingredients, using the shared i
 
 ![A recipe's tabs: a. Info with time, servings and times logged; b. Ingredients with 1 servings, 2 metric or US units, 3 add to shopping list; c. Steps with 1 Start cooking; d. Storage with fridge, freezer, reheat and prep-ahead notes](images/recipe-tabs.png)
 
-Every recipe opens on **Info** (a): how long it takes, how many it serves, how often you've made it, its allergen labels and any variants. **Ingredients** (b) scales with the servings buttons **(1)**, converts between grams and cups with **g / ml** **(2)**, and sends everything to your shopping list with **Add to list** **(3)**. **Steps** (c) shows the method, with **Start cooking** **(1)** to switch to cooking mode. **Log** keeps every time you cooked it, with a thumbs up or down and a note. **Storage** (d) tells you how long it keeps in the fridge, whether it freezes, how to reheat it and what you can prepare ahead. Tap the heart at the top of any recipe to make it a favourite; **Filters → Favourites only** then shows just those.
+Every recipe opens on **Info** (a): how long it takes, how many it serves, how often you've made it and its category, with the diet and allergen labels folded into **Diet & allergens**, which you can open, plus a variants button when the recipe has versions. **Ingredients** (b) scales with the servings buttons **(1)**, converts between grams and cups with **g / ml** **(2)**, and sends everything to your shopping list with **Add to list** **(3)**. **Steps** (c) shows the method, with **Start cooking** **(1)** to switch to cooking mode. **Log** keeps every time you cooked it, with a thumbs up or down and a note. **Storage** (d) tells you how long it keeps in the fridge, whether it freezes, how to reheat it and what you can prepare ahead. Tap the heart at the top of any recipe to make it a favourite; **Filters → Favourites only** then shows just those.
 
 ## Cooking mode
 
@@ -52,7 +58,7 @@ Cooking mode shows one step at a time in big letters, so you can read it from ac
 
 ## Adding recipes without typing
 
-Typing recipes over is nobody's favourite job, so there are easier ways in. Open **Import recipe** (on Home, in the **+** menu, or from the *Don't feel like typing?* link at the start of the Add recipe wizard) and paste a link.
+Typing recipes over is nobody's favourite job, so there are easier ways in. Open **Import recipe** (from Home → **⋯ Kitchen tools**, in the **+** menu, or from the *Don't feel like typing?* link at the start of the Add recipe wizard) and paste a link.
 
 <p align="center">
   <picture>
@@ -81,13 +87,13 @@ Tick things off as you shop. A ticked item lingers for a few seconds before it d
 
 <br clear="all">
 
-## Meal Prep: one day at a time
+## Meal Prep: a calm week
 
 <img src="images/plan.png" align="right" hspace="14" width="420" alt="The week planner: a. the week strip with 1 days, 2 Add a recipe, 3 Other plan; b. the What's the plan? sheet with Eating out, Takeaway, Dinner with friends and Leftovers">
 
 Meal Prep is a calm week planner. Pick a day **(1)** and give it a recipe **(2)**, or a different kind of plan **(3)**: eating out, takeaway, dinner with friends, leftovers or anything you type. Days can hold more than one thing and a recipe can cover several days, which is how leftovers work.
 
-Recipes you add to the shopping list are remembered in a small inbox, "Recipes to plan", so you can still give them a day later. Scroll down for the rest of the week.
+Recipes you add to the shopping list are remembered under **Waiting to be planned**, so you can still give them a day later. Below the day you also find **The rest of your week** and **Inspiration & favourites**, which are folded away until you open them.
 
 <br clear="all">
 
@@ -101,7 +107,7 @@ Kitchen stats counts what's in your cookbook and what actually ends up on the ta
 
 ## Settings
 
-Settings has a search box, so you rarely need to hunt. **Appearance** covers light, dark or automatic theme, the colour palette and the icon on the Home button. **Recipes** covers metric or US units, the default view, whether search looks at titles or ingredients, and which category the cookbook opens on. **Tags** lets you tidy up your tags and the shared allergen dictionary. The shared dictionary is kept by its editors. Everyone else can still add words or set their own tags for a word: those only apply to your own recipes, are marked *your word* or *your version*, and are your own responsibility. **Use shared** takes your version away again. **Backup & export** makes a full backup, a PDF cookbook, or reads a backup back in; see [[Using the app]]. At the bottom you'll find how much space the app takes on your device, which version you're running, and a button to check for updates.
+Settings is split into five tabs. **General** has your account, links, the app version and a button to check for updates, and the search box, so you rarely need to hunt. **App** covers the light, dark or automatic theme, the colour palette, the icon on the Home button and the titles on the main page. **Recipes** covers metric or US units, the default view, whether search looks at names or ingredients, which category the cookbook opens on and **Always stocked**, the staples like salt and oil that your shopping list treats as "probably have". **Tags** lets you tidy up your tags and the shared allergen dictionary. The shared dictionary is kept by its editors. Everyone else can still add words or set their own tags for a word: those only apply to your own recipes, are marked *your word* or *your version*, and are your own responsibility. **Use shared** takes your version away again. **Data** makes a full backup, a PDF cookbook, or reads a backup back in; see [[Using the app]]. It also shows how much space the app takes on your device.
 
 ## Everywhere, also offline
 
