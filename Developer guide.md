@@ -18,6 +18,19 @@ Each recipe is one row in the `recipes` table, with its ingredients, steps and v
 
 The app keeps a copy of your last recipe list in the browser's storage, per account, so it can show your cookbook straight away and survive a flaky connection. A few small preferences, like how the shopping list is grouped, live there too. Guest mode never touches the database: its demo cookbook comes from `src/lib/demoData.js`, its photos from `public/demo/`, and everything lives only in memory, so the demo keeps working even when the database is asleep.
 
+## Sharing a Supabase project with other apps
+
+A Supabase project can host more than one personal app, and myrecipes is written to be a polite guest. It only touches its own tables (`recipes`, `recipe_groups`, `cook_log`, `shopping_list`, `meal_groups`, `collections`, `collection_recipes`, `user_preferences`, `app_feedback`, `ingredient_tags`, `my_ingredient_tags`, `recipe_computed_tags`, `dictionary_editors`), its own functions and the `recipe-photos` storage bucket. A newer database also has a small `myrecipes_private` schema for one function.
+
+**What is safe.** The app has no "delete my account" or "wipe everything" button and never removes users. A backup reads a fixed list of tables, only your own rows. A restore only adds or updates rows in that same list; it never deletes, and it never goes near other tables or buckets. `supabase-schema.sql` and the files in `supabase/migrations/` only create or change myrecipes' own tables, policies and bucket, and are safe to run again.
+
+**What to be careful with.**
+- **Sign-in is shared.** One login works in every app on the project. Signing out in myrecipes ends that login's sessions everywhere, so the other apps ask you to sign in again too.
+- **Deleting a user** in the Supabase dashboard also deletes their myrecipes data (it is linked to the user), and whatever your other apps keep for that user.
+- **Table names are generic.** Names like `collections`, `user_preferences` and `app_feedback` could already exist in another app. Check before running the schema in a project that is in use, and give the other app's tables a prefix of its own.
+- **Keep storage apart.** Give every app its own bucket. myrecipes never lists or empties other buckets, but your own scripts might.
+- **One project, one sleep.** On the free plan a project that nobody opens for a week is paused, and that pauses every app on it.
+
 ## Under the hood
 
 `src/App.jsx` is the shell. It decides between the sign-in screen, guest mode and your cookbook, loads your recipes and preferences, and switches between the tabs. Each tab is a file in `src/components/views/`, loaded only when you first open it: `AllRecipesView`, `ShoppingListView`, `HomeView`, `MealPrepView`, `StatsView` and `SettingsView`. A single recipe is `RecipeDetail.jsx`, with its tabs in `components/recipe_tabs/`; the add-recipe wizard is `AddRecipeWizard.jsx` with its steps in `components/wizard/`; cooking mode is `CookingMode.jsx`.

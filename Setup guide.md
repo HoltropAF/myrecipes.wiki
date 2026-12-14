@@ -38,6 +38,12 @@ That's it. Open your address, enter your email and tap the link you receive. To 
 
 Moving over from the shared app? In the shared app, go to **Settings → Data** and download a **Full backup**. In your own copy, use **Import a backup** on the same screen and choose that file.
 
+## Sharing the project with another app
+
+You can use one Supabase project for myrecipes and another personal app of yours; that is handy because the free plan only gives you a couple of projects. myrecipes keeps to its own tables and its own `recipe-photos` bucket, and its backup and restore never touch anything else.
+
+A few things to keep in mind: the other app should use its own table prefix and its own storage bucket, because myrecipes uses plain names like `collections` and `user_preferences`. Sign-in is shared, so signing out in one app signs you out of the others, and deleting a user in the dashboard removes their data from every app. If the project goes to sleep, all apps on it do. The [[Developer guide]] has the details.
+
 ## Keeping your database awake
 
 A free Supabase project goes to sleep after seven days without visits. Nothing is deleted, but the app can't load your recipes until you wake it: sign in at **supabase.com**, open your project and click **Restore project**.

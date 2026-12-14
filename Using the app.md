@@ -36,7 +36,7 @@ Your cookbook is stored online, so a new phone or a cleared browser costs you no
 
 - **Full backup** downloads one file with everything: recipes, cook log, shopping list, meal plans, collections and preferences.
 - **Printable cookbook** builds a nicely laid out PDF of your recipes, through your browser's print dialog.
-- **Import a backup** reads that backup file back in. *Merge* adds what's missing and updates what's there; *Replace* first clears your current data, so only use it when you mean it.
+- **Import a backup** reads that backup file back in. It adds what's missing and updates what's there and never deletes anything, so restoring the same file twice changes nothing the second time.
 
 Photos stay where they are online; the backup links to them rather than including them.
 
