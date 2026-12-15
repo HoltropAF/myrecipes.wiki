@@ -83,7 +83,7 @@ npm run build
 
 When you're happy, merge the branch into `main` and push. That updates your live app.
 
-Every release gets one entry at the top of `changelog.md` and a matching line in `src/lib/releaseNotes.js`, which is what the app shows under Settings → What's new, plus a version bump in `package.json`. On the free Vercel plan every merge to `main` is a deployment and deployments are rate limited, so collect changes into larger releases rather than merging every small fix.
+If you work on the main repository, changes flow feature branch → `dev` → `main`. Open your pull request into `dev`; CI (lint, tests, build) runs on every pull request whatever it targets. A release is one pull request `dev` → `main`, merged with a **merge commit** rather than a squash so the individual commits stay in the history, and it carries a version bump in `package.json`, one entry at the top of `changelog.md` and a matching line in `src/lib/releaseNotes.js` (what the app shows under Settings → What's new). Afterwards `dev` is fast-forwarded to `main`. Vercel only builds `main`: `vercel.json` has an `ignoreCommand` that tells Vercel to skip every other branch, because on the free plan every build counts against a deployment limit. So collect changes into larger releases rather than merging every small fix.
 
 Careful: the app on your computer talks to the same database as your live app. That's fine for layout work, but anything you delete is really deleted. For a safe playground, make a second free Supabase project, set it up the same way, and put its values in your `.env`.
 
