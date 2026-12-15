@@ -42,7 +42,7 @@ Photos stay where they are online; the backup links to them rather than includin
 
 ## Who can see your data
 
-Only you. Every recipe, cook, list item and plan is stored with your account, and the database itself refuses to show it to anyone else, so even a mistake in the app can't leak it to another user. Recipe photos are the one exception to keep in mind: they're stored at a long, unguessable web address, which means anyone you give that exact address to can open the picture.
+Only you. Every recipe, cook, list item and plan is stored with your account, and the database itself refuses to show it to anyone else, so even a mistake in the app can't leak it to another user. Recipe photos are the one exception to keep in mind: they're stored at a long, unguessable web address, which means anyone you give that exact address to can open the picture. Your optional birthday is different again: it is stored only on the device you typed it on, never sent to the database, removed when you sign out, and included in a backup file (restored only onto a device that has none). Clearing cached data does not remove it; use **Remove** next to the birthday field.
 
 One list is shared on purpose: the ingredient dictionary that decides which ingredients count as dairy, gluten, meat and so on. Its editors keep it, so one person's slip can't change everybody's labels. You can still add a word it's missing, or give a word different tags, in Settings or while adding a recipe. Those changes are saved for your own recipes only, and since nobody checks them, those labels are your own responsibility.
 
