@@ -28,7 +28,7 @@ The suggestion takes a short moment on purpose; an instant answer feels random. 
 
 <img src="images/recipes-find.png" align="right" hspace="14" width="260" alt="The top of the Recipes tab: 1 the Dopamine Menu collection, 2 search, 3 Filters, 4 sorting, 5 Linked first, 6 grouped view, 7 the Name and Ingredient chips">
 
-The Recipes tab holds everything you've saved. Your collections sit in a row at the top, and the **Dopamine Menu** **(1)** is the one for recipes that never let you down. Make it a collection by that name and fill it yourself, or let the app suggest one from the dishes you cook often and rate well.
+The Recipes tab holds everything you've saved. Your collections sit in a row at the top, and the **Dopamine Menu** **(1)** is the one for recipes that never let you down. Make it a collection by that name and fill it yourself, or let the app suggest one from the dishes you cook often and rate well. The dice button **Surprise me** rolls a random recipe, if you like from one collection, category or tag, and **Roll again** gives another. On a card, swipe right to favourite it or left for its collections, or use the **⋯** button, which does the same without a gesture; every change can be undone for a few seconds. The **↻** button turns a card over to show its ingredients.
 
 Search **(2)** looks through titles, notes and tags. The **Name** and **Ingredient** chips **(7)** under it switch between searching by name and by ingredient, which is handy for "what can I do with this leftover courgette". **Filters** **(3)** narrow the list down by meal type, tag, diet or favourites.
 
@@ -58,13 +58,13 @@ Diet and allergen labels are worked out from the ingredients, using the shared i
 
 ![A recipe's tabs: a. Info with time, servings and times logged; b. Ingredients with 1 servings, 2 metric or US units, 3 add to shopping list; c. Steps with 1 Start cooking; d. Storage with fridge, freezer, reheat and prep-ahead notes](images/recipe-tabs.png)
 
-Every recipe opens on **Info** (a): how long it takes, how many it serves, how often you've made it and its category, with the diet and allergen labels folded into **Diet & allergens**, which you can open, plus a variants button when the recipe has versions. **Ingredients** (b) scales with the servings buttons **(1)**, converts between grams and cups with **g / ml** **(2)**, and sends everything to your shopping list with **Add to list** **(3)**. **Steps** (c) shows the method, with **Start cooking** **(1)** to switch to cooking mode. **Log** keeps every time you cooked it, with a thumbs up or down and a note. **Storage** (d) tells you how long it keeps in the fridge, whether it freezes, how to reheat it and what you can prepare ahead. Tap the heart at the top of any recipe to make it a favourite; **Filters → Favourites only** then shows just those.
+Every recipe opens on **Info** (a): how long it takes, how many it serves, how often you've made it and its category, with the diet and allergen labels folded into **Diet & allergens**, which you can open, plus a variants button when the recipe has versions. **Ingredients** (b) scales with the servings buttons **(1)**, converts between grams and cups with **g / ml** **(2)**, and sends everything to your shopping list with **Add to list** **(3)**. **Steps** (c) shows the method, with **Start cooking** **(1)** to switch to cooking mode. **Log** keeps every time you cooked it, with a thumbs up or down and a note. **Storage** (d) tells you how long it keeps in the fridge, whether it freezes, how to reheat it and what you can prepare ahead. Tap the heart at the top of any recipe to make it a favourite; **Filters → Favourites only** then shows just those. On **Ingredients**, the servings stepper has a slider next to it, and scaled amounts are rounded the way you measure (½, ⅓, 5 g steps); your saved recipe never changes, and **Back to N** returns to the original.
 
 ## Cooking mode
 
 <img src="images/cooking.png" align="right" hspace="14" width="200" alt="Cooking mode: 1 Exit, 2 Back, 3 Next">
 
-Cooking mode shows one step at a time in big letters, so you can read it from across the counter. The screen stays on while it's open. Imported recipes can show a photo under a step, so you can see what it should look like. When a step mentions a time, like "simmer for 20 minutes", a timer button appears; you can run several at once for the rice, the oven and the sauce. Oven temperatures follow your unit setting. **Next** **(3)** and **Back** **(2)** move through the steps and **Exit** **(1)** leaves; at the end the app offers to log the cook.
+Cooking mode shows one step at a time in big letters, so you can read it from across the counter. The screen stays on while it's open. Imported recipes can show a photo under a step, so you can see what it should look like. When a step mentions a time, like "simmer for 20 minutes", a timer button appears; you can run several at once for the rice, the oven and the sauce. Oven temperatures follow your unit setting. **Next** **(3)** and **Back** **(2)** move through the steps and **Exit** **(1)** leaves; at the end the app offers to log the cook. Swipe or use the arrow keys to change step, tap **Ingredients** to see them all, and if you leave and come back within a few hours you pick up at the same step. A time in a step (like 25 min or 1 hour 10 min) is a tappable timer; several can run at once and a banner shows when one is done. Timers follow the clock, but a locked phone may still stay silent until you wake it, so keep an eye on the screen.
 
 <br clear="all">
 
@@ -93,7 +93,7 @@ You can also fill in the plain-text recipe template yourself, which is a quick w
 
 <img src="images/list.png" align="left" hspace="14" width="230" alt="The shopping list: 1 add an item, 2 sort by type, recipe or A–Z, 3 auto-hide checked items">
 
-Type anything in the box at the top **(1)**, or send a whole recipe's ingredients from its Ingredients tab. The list sorts itself into supermarket aisles, bread and bakery, dairy and eggs, fruit and veg and so on, in English and Dutch. If two recipes both need onions, they're added together instead of listed twice. Switch **(2)** to see the list per recipe or simply A–Z.
+Type anything in the box at the top **(1)**, or send a whole recipe's ingredients from its Ingredients tab. The list sorts itself into supermarket aisles, bread and bakery, dairy and eggs, fruit and veg and so on, in English and Dutch. If two recipes both need onions, they're added together instead of listed twice. Switch **(2)** to see the list per recipe or simply A–Z. Ticking an item pops it, removing items (or clearing the checked ones) can be undone for a few seconds, and **Share list** sends the unchecked items as text through your phone's share sheet or copies them.
 
 Tick things off as you shop. A ticked item lingers for a few seconds before it disappears, so a mis-tap is easy to undo, and **Auto-hide** **(3)** decides whether ticked items hide by themselves. Staples you always have at home, like salt and oil, can be skipped automatically.
 
@@ -113,7 +113,7 @@ Recipes you add to the shopping list are remembered under **Waiting to be planne
 
 <img src="images/stats.png" align="left" hspace="14" width="220" alt="Kitchen stats: recipes, cooks logged, recipes tried and never made, recipes per category and the most cooked list">
 
-Kitchen stats counts what's in your cookbook and what actually ends up on the table: how many cooks you've logged, how many recipes you've tried and how many you've never made, your recipes per category, and your most-cooked dishes. It's a nice way to rediscover forgotten gems.
+Kitchen stats counts what's in your cookbook and what actually ends up on the table: how many cooks you've logged, how many recipes you've tried and how many you've never made, your recipes per category, and your most-cooked dishes. It's a nice way to rediscover forgotten gems. At the top, a flame shows how many weeks in a row you have cooked, with the last eight weeks as dots.
 
 <br clear="all">
 
