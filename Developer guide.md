@@ -37,6 +37,8 @@ A Supabase project can host more than one personal app, and myrecipes is written
 
 Logic without a screen of its own lives in `src/lib/`: parsing pasted ingredients and steps, unit conversion, supermarket aisles, the "what should I cook" suggestion, finding timers in step text, backups and the recipe template. Every file starts with a short comment saying what it does. `src/lib/i18n.js` holds all English and Dutch text; components fetch it with `useT()`. `src/lib/supabase.js` is the one Supabase client everything shares.
 
+The playful parts live in their own small files so they are easy to find, change or switch off. `src/motion.css` holds the motion tokens and the micro-animations, all driven by one attribute on `<html>`: `data-motion` is `full`, `fade` (Reduce motion) or `off`, set by `src/lib/funPrefs.js` from the Settings switches and the system setting. `src/lib/funRules.js` decides what may play (Reduce motion silences confetti, snow and haptics), `src/lib/seasons.js` holds the date windows (Easter and Pancake Day are computed from the year), and `SeasonLayer.jsx` shows the seasonal touches. To try a season out of season, add `?season=halloween` (or `newyear`, `valentine`, `easter`, `pancake`, `kingsday`, `sinterklaas`, `birthday`) to the address, or `?season=off` to stop. Texts for these features live in `src/lib/i18nFun/<feature>.js`, one file per feature with English and Dutch side by side; `i18n.js` merges them under `t('fun.<feature>.…')`. The optional birthday is kept on the device only (`src/lib/birthday.js`) and travels in the backup file as `local_preferences`.
+
 The whole database setup is one file, `supabase-schema.sql`: tables, row-level security, the tag triggers, the photo bucket and a starter dictionary. It is safe to run again on an existing database. `supabase/migrations/` keeps the history of individual changes, all of which are already folded into that file; when you change the database, add a migration and update the schema file too. Tests are in `tests/` and use Node's built-in test runner. `public/setup.html` is the stand-alone setup wizard, and `docs/recipe-template.txt` is the template the AI import fills in.
 
 The only configuration the app needs is `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. Both end up inside the published app and are visible to anyone, which is fine: the anon key can only do what row-level security allows.
@@ -80,6 +82,8 @@ npm run build
 ```
 
 When you're happy, merge the branch into `main` and push. That updates your live app.
+
+Every release gets one entry at the top of `changelog.md` and a matching line in `src/lib/releaseNotes.js`, which is what the app shows under Settings → What's new, plus a version bump in `package.json`. On the free Vercel plan every merge to `main` is a deployment and deployments are rate limited, so collect changes into larger releases rather than merging every small fix.
 
 Careful: the app on your computer talks to the same database as your live app. That's fine for layout work, but anything you delete is really deleted. For a safe playground, make a second free Supabase project, set it up the same way, and put its values in your `.env`.
 

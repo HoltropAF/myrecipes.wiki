@@ -20,6 +20,8 @@ This wiki has three parts.
 
 **Can I use it in Dutch?** Yes. The app speaks English and Dutch; switch in Settings. Your recipes stay in whatever language you wrote them.
 
+**Is there anything fun in it?** A little: soft animations, confetti when you reach a milestone, a cooking streak, a dice button that picks a recipe for you, and seasonal touches like snow in December. Every flourish can be switched off in Settings, and none of them moves when your device asks for reduced motion.
+
 **What if I lose my phone?** Your cookbook lives online, so you sign in on the new phone and everything is there.
 
 **What if the shared app is down?** The shared app runs on a free database that can fall asleep when nobody has used it for a week, and while it sleeps nobody can sign in. If you'd rather not depend on that, the [[Setup guide]] describes three levels: the shared app where everything is done for you, your own copy that runs on its own database, and your own fork that can also take in updates. Your recipes move along with a backup from Settings.
