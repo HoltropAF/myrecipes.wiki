@@ -18,7 +18,7 @@
 
 **There are no animations, confetti or snow.** Look at Settings → App → **Fun & motion**: each flourish has its own switch, and **Reduce motion** (or your device's own reduced-motion setting) turns every effect into a plain fade and keeps confetti, snow and haptics off. Haptics also depend on the phone; iPhones don't support them in a web app.
 
-**A timer didn't ring while my phone was locked.** Timers count against the clock, so they show the right time as soon as you look again, but a browser may keep a locked or backgrounded page silent. Cooking mode keeps the screen on while it is open; keep an eye on the screen for long timers.
+**A timer didn't ring while my phone was locked.** Timers count against the clock, so they show the right time as soon as you look again, but a browser may keep a locked or backgrounded page silent. Your running timers are listed in the small bar at the top of every screen, and they are kept when you leave Cooking mode or reload. A web app cannot ring on a locked phone or after the page is closed, so for long timers also set one in your phone's clock app. In the timer list you can opt in to notifications, which only work while the app is still open in the background.
 
 **My birthday is gone after signing out.** It is kept on the device only and is removed when you sign out, so it doesn't linger on a shared phone. Enter it again in Settings → General, or restore it from a backup file that contains it.
 
