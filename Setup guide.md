@@ -12,7 +12,7 @@ There are three ways to use myrecipes. They differ in who looks after what, so p
 
 **Level 3** is level 2 plus updates and changes. See [Your own fork](#your-own-fork) at the end of this page.
 
-Moving between levels is easy: make a **Full backup** in Settings in one place and use **Import a backup** in the other.
+Moving between levels is easy: download a **Data backup** in Settings in one place and use **Import a backup** in the other.
 
 The one thing to arrange first is a free **GitHub** account at [github.com/signup](https://github.com/signup). GitHub keeps your copy of the code, and Vercel needs it to put that copy online. For Supabase and Vercel you can then simply choose **Continue with GitHub**, so there are no extra passwords to remember.
 
@@ -36,7 +36,7 @@ Sign-in works by emailing you a link, and Supabase needs to know where that link
 
 That's it. Open your address, enter your email and tap the link you receive. To put the app on your phone, open the address there and choose **Add to Home screen**.
 
-Moving over from the shared app? In the shared app, go to **Settings → Data** and download a **Full backup**. In your own copy, use **Import a backup** on the same screen and choose that file.
+Moving over from the shared app? In the shared app, go to **Settings → Data** and download a **Data backup**. In your own copy, use **Import a backup** on the same screen and choose that file.
 
 ## Sharing the project with another app
 

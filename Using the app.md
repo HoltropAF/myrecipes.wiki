@@ -34,9 +34,9 @@ When you've cooked something, tap **Done** at the end of cooking mode, or **Log 
 
 Your cookbook is stored online, so a new phone or a cleared browser costs you nothing: sign in and it's all there. Still, it's yours, so you can take it with you. In **Settings → Data**:
 
-- **Full backup** downloads one file with everything: recipes, cook log, shopping list, meal plans, collections and preferences.
-- **Printable cookbook** builds a nicely laid out PDF of your recipes, through your browser's print dialog.
-- **Import a backup** reads that backup file back in. It adds what's missing and updates what's there and never deletes anything, so restoring the same file twice changes nothing the second time.
+- **Keep a copy → Data backup**: **Download (JSON)** saves one file with your recipes, cook log, shopping list, meal plans, collections, linked recipes and preferences, plus your birthday and Home lists from this device.
+- **Keep a copy → Printable cookbook** builds a nicely laid out PDF of your recipes, through your browser's print dialog.
+- **Restore → Import a backup** reads that file back in. It shows what is in it first, adds what's missing, updates what's there and never deletes anything, so restoring the same file twice changes nothing the second time.
 
 Photos stay where they are online; the backup links to them rather than including them.
 
