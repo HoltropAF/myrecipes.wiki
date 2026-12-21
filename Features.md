@@ -97,7 +97,9 @@ Whichever way you came in, you see a preview first. Recipes you already have are
 
 The **wizard** under **+ → Add recipe** is there for your own recipes: name, ingredients, steps and extras. Paste whole blocks of text and it sorts out the amounts, units and numbering for you. Adding a photo is optional; a button searches Google Images for the dish if you want a picture to save.
 
-You can also fill in the plain-text recipe template yourself, which is a quick way to move a stack of recipes in at once. If you use Claude Code, the repository has an `import-recipe` skill (in `skills/`) that does the chatbot route in one go.
+You can also fill in the plain-text recipe template yourself, which is a quick way to move a stack of recipes in at once.
+
+**Many recipes with their pictures: a zip.** The same import screen takes a `.zip`. Inside it sits one `recipes.txt` (one block per recipe) and a `photos` folder; a recipe points to its picture with `Photo (link): photos/dish.jpg`, and a step with `| photo: photos/step1.jpg`. The preview shows every recipe with its picture and a tick box, and **Import** saves the ticked ones and keeps their pictures in your own storage. Pictures must be jpg, png, webp or gif, up to 8 MB each; the zip up to 40 MB and 100 recipes. If you use Claude Code, the repository has an `import-recipe` skill (in `skills/`): give it a list of links, from websites, Instagram or TikTok, and it finds each recipe and its picture and hands back one zip, checked with `scripts/pack-recipe-zip.mjs`. A chatbot that cannot run commands can still give you the `recipes.txt` text to paste.
 
 ## The shopping list
 
