@@ -101,6 +101,8 @@ You can also fill in the plain-text recipe template yourself, which is a quick w
 
 **Many recipes with their pictures: a zip.** The same import screen takes a `.zip`. Inside it sits one `recipes.txt` (one block per recipe) and a `photos` folder; a recipe points to its picture with `Photo (link): photos/dish.jpg`, and a step with `| photo: photos/step1.jpg`. The preview shows every recipe with its picture and a tick box, and **Import** saves the ticked ones and keeps their pictures in your own storage. Pictures must be jpg, png, webp or gif, up to 8 MB each; the zip up to 40 MB and 100 recipes. If you use Claude Code, the repository has an `import-recipe` skill (in `skills/`): give it a list of links, from websites, Instagram or TikTok, and it finds each recipe and its picture and hands back one zip, checked with `scripts/pack-recipe-zip.mjs`. A chatbot that cannot run commands can still give you the `recipes.txt` text to paste.
 
+**Where a recipe came from.** The Info tab shows a Source row when a recipe has one. A web link shows as just the site name (for example `cafemaddy.com`) and opens the page when you tap it; a few words such as "Oma" show as plain text. You can add or change it when you edit a recipe, and imports fill it in from the template's `Source` line. It is saved up to 300 characters.
+
 ## The shopping list
 
 <img src="images/list.png" align="left" hspace="14" width="230" alt="The shopping list: 1 add an item, 2 sort by type, recipe or A–Z, 3 auto-hide checked items, 4 Share list">
